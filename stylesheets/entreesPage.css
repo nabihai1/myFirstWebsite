@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Jua&display=swap');
+body {
+    background-color: #FFF5CC;
+    margin: 0;
+    overflow-x: hidden;
+    font-family: 'Jua', sans-serif;
+    font-size: 25px;
+    color: #512B00;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.menu-box {
+   background-color: white;
+   width: 1300px;
+   height: 500px;
+   border: #512B00 solid 3px;
+   margin: 20px;
+   margin-top: 1.5rem;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+}
+
+.lists-container {
+    display: flex;
+    align-items: baseline;
+    gap: 2rem;
+    padding: 1rem;
+    width: 100%;
+    margin-left: 2rem;
+}
+
+.lunches {
+    display: flex;
+    justify-content: center;
+}
+
+.e-back-button button {
+    background-color: #FFB3B7;
+    border: #512B00 solid 3px;
+    border-radius: 30px;
+    color: #512B00;
+    font-family: 'Jua', sans-serif;
+    font-size: 1.5rem;
+    padding: 1rem 1.5rem;
+    margin-left: 1.5rem;
+    line-height: 1;
+    margin-bottom: 1rem;
+}
+
+.e-back-button button:hover {
+    background-color: #512B00;
+    color: #FFB3B7;
+}

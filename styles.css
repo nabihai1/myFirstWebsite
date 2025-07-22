@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Jua&display=swap');
+
+body {
+    background-color: #FFF5CC;
+    font-family: 'Jua', sans-serif;
+    font-size: 48px;
+    color: #512B00;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.banner {
+   background-color: white;
+   height: 45px;
+   width: 100vw;
+   border: 3px solid #512B00;
+   position: relative;
+   margin-top: 74px;
+}
+
+.cute-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 6rem;
+    gap: 2rem;
+}
+
+.pinkStarOne img,
+.pinkStarTwo img {
+    height: 100px; 
+    width: auto;
+    display: block;
+}
+
+.title-sticker {
+    width: 55rem;
+    height: auto;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.title-sticker img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.main-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    position: relative;
+    margin-top: 2rem;
+}
+
+.entrees-button, .desserts-button, .beverages-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    margin: 5px;
+    width: 400px;
+    height: 285px;
+}
+
+/* suggestions form */
+
+.suggestions-form label {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    margin-top: 6rem;
+    margin-left: 3rem;
+}
+
+.input-button {
+    display: flex;
+    align-items: center;
+    padding: 0.5rem;
+}
+
+.input-button input {
+    width: 30rem;
+    padding: 1rem;
+    border: #512B00 solid 3px;
+    border-radius: 30px;
+    outline: none;
+    margin-left: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.input-button button {
+    background-color: #FFB3B7;
+    border: #512B00 solid 3px;
+    border-radius: 30px;
+    color: #512B00;
+    font-family: 'Jua', sans-serif;
+    font-size: 1.5rem;
+    padding: 1rem 1.5rem;
+    margin-left: 1rem;
+    line-height: 1;
+    margin-bottom: 1rem;
+}
+
+.input-button button:hover {
+    background-color: #512B00;
+    color: #FFB3B7;
+}

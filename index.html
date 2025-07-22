@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>recipe library</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+<!--header/banner-->
+    <div class="banner">
+        <div class="cute-title">
+            <div class="pinkStarOne">
+                <img src="./images/Star 1.png" alt="Pink star 1.">
+            </div>
+            <div class="title-sticker">
+                <img src="./images/recipe library label.png" alt="Sticker for title.">
+            </div>
+            <div class="pinkStarTwo">
+                <img src="./images/Star 1.png" alt="Pink star 2.">
+            </div>
+        </div>
+       <!--main buttons-->
+        <div class="main-buttons">
+       <!--entrees button and hover-->
+        <div>
+            <a href="./pages/entrees.html">
+                <img class="entrees-button" src="./images/entrees button.png" alt="Cute pic of an entree."
+                    onmouseover="src='./images/entrees-hover.png'"
+                    onmouseout="src='./images/entrees button.png'">
+            </a>
+        </div>
+        <!--desserts button and hover-->
+        <div>
+            <a href="./pages/desserts.html">
+                <img class="desserts-button" src="./images/desserts button.png" alt="Cute pic of desserts."
+                    onmouseover="src='./images/desserts-hover.png'"
+                    onmouseout="src='./images/desserts button.png'">
+            </a>
+        </div>
+        <!--beverages button and hover-->
+        <div>
+            <a href="./pages/beverages.html">
+                <img class="beverages-button" src="./images/beverages button.png" alt="Cute pic of an owl cappucino."
+                    onmouseover="src='./images/beverages-hover.png'"
+                    onmouseout="src='./images/beverages button.png'">
+            </a>
+        </div>    
+    </div>
+    <!--recipe suggestions form-->
+    <div>
+        <form class="suggestions-form">
+            <label>Recipe Suggestions:</label>
+            <!--input box & submit button-->
+            <div class="input-button">
+                <input type="text">
+                <button type="submit">Submit</button>
+            </div>
+        </form> 
+    </div>
+</body>
+</html>
