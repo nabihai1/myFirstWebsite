@@ -1,11 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Jua&display=swap');
 body {
     background-color: #FFF5CC;
-    margin: 0;
-    overflow-x: hidden;
     font-family: 'Jua', sans-serif;
     font-size: 25px;
     color: #512B00;
+    margin: 0;
+    width: 100%;
+    height: 100%;
 }
 
 .main-container {
@@ -13,34 +14,97 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+}
+
+.entrees-banner {
+    display: inline-block;
     position: relative;
+}
+
+.entrees-banner img{
+    object-fit: contain;
+    width: 100%;
+    height: auto;
+    border-bottom: #512B00 solid 3px;
+}
+
+.title {
+    font-size: 50px;
+    color: white;
+    position: absolute;
+    text-align: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-shadow: 
+    -2px -2px 0 #512B00,
+     0   -2px 0 #512B00,
+     2px -2px 0 #512B00,
+     2px  0   0 #512B00,
+     2px  2px 0 #512B00,
+     0    2px 0 #512B00,
+    -2px  2px 0 #512B00,
+    -2px  0   0 #512B00;
 }
 
 .menu-box {
    background-color: white;
-   width: 1300px;
+   width: 95%;
    height: 500px;
    border: #512B00 solid 3px;
-   margin: 20px;
-   margin-top: 1.5rem;
-   display: flex;
-   flex-direction: column;
-   justify-content: center;
-   align-items: center;
+   margin: 25px;
+   
+   position: relative;
+}
+
+a:link {
+    color: #512B00;
+}
+
+a:hover {
+    color: #FFB3B7;
+}
+
+a:active {
+    color: #265924;
+}
+
+a:visited {
+    color: #551A8B;
 }
 
 .lists-container {
     display: flex;
     align-items: baseline;
-    gap: 2rem;
-    padding: 1rem;
-    width: 100%;
-    margin-left: 2rem;
+    padding: 5px;
+}
+
+.b-heading {
+    display: flex;
+    position: absolute;
+    left: 50px;
+}
+
+.breakfasts {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    left: 50px;
+}
+
+.l-heading {
+    display: flex;
+    position: absolute;
+    left: 65%;
 }
 
 .lunches {
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    left: 65%;
 }
 
 .e-back-button button {
@@ -49,11 +113,10 @@ body {
     border-radius: 30px;
     color: #512B00;
     font-family: 'Jua', sans-serif;
-    font-size: 1.5rem;
-    padding: 1rem 1.5rem;
-    margin-left: 1.5rem;
-    line-height: 1;
-    margin-bottom: 1rem;
+    font-size: 20px;
+    padding: 15px 15px;
+    margin: 15px;
+    margin-left: 25px;
 }
 
 .e-back-button button:hover {
