@@ -117,6 +117,7 @@ a:visited {
     padding: 15px 15px;
     margin: 15px;
     margin-left: 25px;
+    cursor: pointer;
 }
 
 .e-back-button button:hover {
